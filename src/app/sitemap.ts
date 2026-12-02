@@ -1,4 +1,4 @@
-import { search } from '@/algolia/search';
+import { algoliaSearch } from '@/algolia/search';
 import { IResult } from '@/algolia/types';
 import { fetchLandingPage } from '@/cms/utils';
 import { Theme } from '@/config';
@@ -88,7 +88,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.5,
     });
 
-    const services = await search({
+    const services = await algoliaSearch({
       query: '',
       limit: 900,
       filters: {
