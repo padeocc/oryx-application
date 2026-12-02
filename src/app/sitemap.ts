@@ -67,20 +67,20 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }
 
   for (const theme of themePages) {
-    if (theme.landingPage) {
-      await fetchLandingPage(theme.landingPage.apiId)
-        .then(data => {
-          pages.push({
-            url: url + theme.landingPage!.path,
-            changeFrequency: 'monthly',
-            priority: 0.8,
-            lastModified: data.lastModified
-          });
-        })
-        .catch((e) => {
-          console.error(`Error fetching landing page ${theme.landingPage?.apiId}:`, e);
-        });
-    }
+    // if (theme.landingPage) {
+    //   await fetchLandingPage(theme.landingPage.apiId)
+    //     .then(data => {
+    //       pages.push({
+    //         url: url + theme.landingPage!.path,
+    //         changeFrequency: 'monthly',
+    //         priority: 0.8,
+    //         lastModified: data.lastModified
+    //       });
+    //     })
+    //     .catch((e) => {
+    //       console.error(`Error fetching landing page ${theme.landingPage?.apiId}:`, e);
+    //     });
+    // }
 
     pages.push({
       url: url + theme.actionPage,
