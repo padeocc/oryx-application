@@ -13,23 +13,23 @@ export const getNavigationItems = ({
     //     isExternal: false
     //   }
     // ],
-    [
-      {
-        name: t('service_addition_label'),
-        href: '/fr/service/add',
-        isExternal: false
-      }
-    ],
-    [
-      {
-        name: t('donate_label'),
-        href: 'https://www.helloasso.com/associations/pour-un-avenir-durable-en-occitanie/formulaires/2',
-        isExternal: true
-      }
-    ]
+    // [
+    //   {
+    //     name: t('service_addition_label'),
+    //     href: '/fr/service/add',
+    //     isExternal: false
+    //   }
+    // ],
+    // [
+    //   {
+    //     name: t('donate_label'),
+    //     href: 'https://www.helloasso.com/associations/pour-un-avenir-durable-en-occitanie/formulaires/2',
+    //     isExternal: true
+    //   }
+    // ]
   ];
 
-  return menu;
+  return [];
 };
 
 export const getBurgerMenuLinks = async () => {
@@ -58,15 +58,15 @@ export const getFooterLinks = async () => {
   const t = await getTranslations('footer');
   return [
     [
-      {
-        name: t('donate_label'),
-        href: 'https://www.helloasso.com/associations/pour-un-avenir-durable-en-occitanie/formulaires/2',
-        isExternal: true
-      },
-      {
-        name: t('service_addition_label'),
-        href: '/fr/service/add'
-      },
+      // {
+      //   name: t('donate_label'),
+      //   href: 'https://www.helloasso.com/associations/pour-un-avenir-durable-en-occitanie/formulaires/2',
+      //   isExternal: true
+      // },
+      // {
+      //   name: t('service_addition_label'),
+      //   href: '/fr/service/add'
+      // },
       {
         name: t('features_to_come_label'),
         isExternal: true,
